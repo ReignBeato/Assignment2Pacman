@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assignment2Pacman", "Assignment2Pacman.csproj", "{F63AAA20-8FA6-496A-9E88-5D4C4C31015F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F63AAA20-8FA6-496A-9E88-5D4C4C31015F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F63AAA20-8FA6-496A-9E88-5D4C4C31015F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F63AAA20-8FA6-496A-9E88-5D4C4C31015F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F63AAA20-8FA6-496A-9E88-5D4C4C31015F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7B5CD8A3-5C60-45E0-B838-2782B0F92F8D}
+	EndGlobalSection
+EndGlobal
